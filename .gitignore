@@ -1,0 +1,5 @@
+venv/
+files/
+exiftool_files/
+exiftool.exe
+source.txt
